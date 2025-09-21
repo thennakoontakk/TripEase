@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">TripEase</string>
+    <string name="title_home">Home</string>
+    <string name="title_search">Search</string>
+    <string name="title_trips">My Trips</string>
+    <string name="title_profile">Profile</string>
+    
+    <!-- Home Fragment -->
+    <string name="welcome_message">Welcome to TripEase</string>
+    <string name="discover_destinations">Discover Amazing Destinations</string>
+    
+    <!-- Search Fragment -->
+    <string name="search_destinations">Search Destinations</string>
+    <string name="search_hint">Where do you want to go?</string>
+    
+    <!-- Trips Fragment -->
+    <string name="my_trips">My Trips</string>
+    <string name="no_trips">No trips planned yet</string>
+    
+    <!-- Profile Fragment -->
+    <string name="profile">Profile</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+</resources>

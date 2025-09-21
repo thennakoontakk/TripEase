@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.tripease.app-mergeReleaseResources-55:/layout/fragment_trips.xml",
+        "source": "com.tripease.app-main-57:/layout/fragment_trips.xml"
+    },
+    {
+        "merged": "com.tripease.app-mergeReleaseResources-55:/layout/fragment_signup.xml",
+        "source": "com.tripease.app-main-57:/layout/fragment_signup.xml"
+    },
+    {
+        "merged": "com.tripease.app-mergeReleaseResources-55:/layout/fragment_login.xml",
+        "source": "com.tripease.app-main-57:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.tripease.app-mergeReleaseResources-55:/layout/activity_main.xml",
+        "source": "com.tripease.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tripease.app-mergeReleaseResources-55:/layout/fragment_home.xml",
+        "source": "com.tripease.app-main-57:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.tripease.app-mergeReleaseResources-55:/layout/fragment_profile.xml",
+        "source": "com.tripease.app-main-57:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.tripease.app-mergeReleaseResources-55:/layout/fragment_search.xml",
+        "source": "com.tripease.app-main-57:/layout/fragment_search.xml"
+    }
+]

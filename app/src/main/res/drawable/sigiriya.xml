@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="800dp"
+    android:height="400dp"
+    android:viewportWidth="800"
+    android:viewportHeight="400">
+  <!-- Sky background -->
+  <path
+      android:fillColor="#87CEEB"
+      android:pathData="M0,0h800v300h-800z"/>
+  
+  <!-- Mountains in background -->
+  <path
+      android:fillColor="#6B8E23"
+      android:pathData="M0,180 Q100,120 200,160 Q300,100 400,140 Q500,80 600,120 Q700,90 800,140 L800,300 L0,300 Z"/>
+  
+  <!-- Sigiriya rock -->
+  <path
+      android:fillColor="#8B4513"
+      android:pathData="M300,300 L350,120 Q400,80 450,120 L500,300 Z"/>
+  
+  <!-- Vegetation on rock -->
+  <path
+      android:fillColor="#228B22"
+      android:pathData="M350,120 Q375,100 400,110 Q425,100 450,120 Q420,130 400,125 Q380,130 350,120"/>
+  
+  <!-- Foreground greenery -->
+  <path
+      android:fillColor="#32CD32"
+      android:pathData="M0,300 L800,300 L800,400 L0,400 Z"/>
+  
+  <!-- Sun -->
+  <path
+      android:fillColor="#FFD700"
+      android:pathData="M700,80 A30,30 0 1,1 700,79.9"/>
+</vector>

@@ -1,0 +1,254 @@
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\AndroidManifest.xml:10: Warning: READ_EXTERNAL_STORAGE is deprecated (and is not granted) when targeting Android 13+. If you need to query or interact with MediaStore or media files on the shared storage, you should instead use one or more new storage permissions: READ_MEDIA_IMAGES, READ_MEDIA_VIDEO or READ_MEDIA_AUDIO. [ScopedStorage]
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\AndroidManifest.xml:11: Warning: WRITE_EXTERNAL_STORAGE is deprecated (and is not granted) when targeting Android 13+. If you need to write to shared storage, use the MediaStore.createWriteRequest intent. [ScopedStorage]
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ScopedStorage":
+   Scoped storage is enforced on Android 10+ (or Android 11+ if using
+   requestLegacyExternalStorage). In particular, WRITE_EXTERNAL_STORAGE will
+   no longer provide write access to all files; it will provide the equivalent
+   of READ_EXTERNAL_STORAGE instead.
+
+   As of Android 13, if you need to query or interact with MediaStore or media
+   files on the shared storage, you should be using instead one or more new
+   storage permissions:
+   * android.permission.READ_MEDIA_IMAGES
+   * android.permission.READ_MEDIA_VIDEO
+   * android.permission.READ_MEDIA_AUDIO
+
+   and then add maxSdkVersion="33" to the older permission. See the developer
+   guide for how to do this:
+   https://developer.android.com/about/versions/13/behavior-changes-13#granula
+   r-media-permissions
+
+   The MANAGE_EXTERNAL_STORAGE permission can be used to manage all files, but
+   it is rarely necessary and most apps on Google Play are not allowed to use
+   it. Most apps should instead migrate to use scoped storage. To modify or
+   delete files, apps should request write access from the user as described
+   at https://goo.gle/android-mediastore-createwriterequest.
+
+   To learn more, read these resources: Play policy:
+   https://goo.gle/policy-storage-help Allowable use cases:
+   https://goo.gle/policy-storage-usecases
+
+   https://goo.gle/android-storage-usecases
+
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:14: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk 34
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application runs on a version of Android that is more recent than
+   your targetSdkVersion specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdkVersion
+   is less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\activity_main.xml:21: Warning: Replace the <fragment> tag with FragmentContainerView. [FragmentTagUsage from androidx.fragment]
+    <fragment
+     ~~~~~~~~
+
+   Explanation for issues of type "FragmentTagUsage":
+   FragmentContainerView replaces the <fragment> tag as the preferred         
+          way of adding fragments via XML. Unlike the <fragment> tag,
+   FragmentContainerView                 uses a normal FragmentTransaction
+   under the hood to add the initial fragment,                 allowing
+   further FragmentTransaction operations on the FragmentContainerView        
+           and providing a consistent timing for lifecycle events.
+
+   https://developer.android.com/reference/androidx/fragment/app/FragmentContainerView.html
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.fragment
+   Feedback: https://issuetracker.google.com/issues/new?component=460964
+
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:40: Warning: A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.17.0 [GradleDependency]
+    implementation 'androidx.core:core-ktx:1.12.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:41: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1 [GradleDependency]
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:42: Warning: A newer version of com.google.android.material:material than 1.10.0 is available: 1.12.0 [GradleDependency]
+    implementation 'com.google.android.material:material:1.10.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:43: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:44: Warning: A newer version of androidx.lifecycle:lifecycle-livedata-ktx than 2.7.0 is available: 2.9.3 [GradleDependency]
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.7.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:45: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.7.0 is available: 2.9.3 [GradleDependency]
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:46: Warning: A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.5 is available: 2.9.3 [GradleDependency]
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.7.5'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:47: Warning: A newer version of androidx.navigation:navigation-ui-ktx than 2.7.5 is available: 2.9.3 [GradleDependency]
+    implementation 'androidx.navigation:navigation-ui-ktx:2.7.5'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:50: Warning: A newer version of com.google.firebase:firebase-bom than 32.6.0 is available: 34.2.0 [GradleDependency]
+    implementation platform('com.google.firebase:firebase-bom:32.6.0')
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:57: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\build.gradle:58: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\themes.xml:13: Warning: Unnecessary; SDK_INT is always >= 21 [ObsoleteSdkInt]
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+                                            ~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\colors.xml:3: Warning: The resource R.color.purple_200 appears to be unused [UnusedResources]
+    <color name="purple_200">#FFBB86FC</color>
+           ~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\colors.xml:4: Warning: The resource R.color.purple_500 appears to be unused [UnusedResources]
+    <color name="purple_500">#FF6200EE</color>
+           ~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\colors.xml:5: Warning: The resource R.color.purple_700 appears to be unused [UnusedResources]
+    <color name="purple_700">#FF3700B3</color>
+           ~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\colors.xml:6: Warning: The resource R.color.teal_200 appears to be unused [UnusedResources]
+    <color name="teal_200">#FF03DAC5</color>
+           ~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\colors.xml:18: Warning: The resource R.color.divider appears to be unused [UnusedResources]
+    <color name="divider">#BDBDBD</color>
+           ~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\drawable\ic_launcher_background.xml:2: Warning: The resource R.drawable.ic_launcher_background appears to be unused [UnusedResources]
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+^
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\drawable\ic_launcher_foreground.xml:2: Warning: The resource R.drawable.ic_launcher_foreground appears to be unused [UnusedResources]
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+^
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\strings.xml:9: Warning: The resource R.string.welcome_message appears to be unused [UnusedResources]
+    <string name="welcome_message">Welcome to TripEase</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\strings.xml:10: Warning: The resource R.string.discover_destinations appears to be unused [UnusedResources]
+    <string name="discover_destinations">Discover Amazing Destinations</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\strings.xml:13: Warning: The resource R.string.search_destinations appears to be unused [UnusedResources]
+    <string name="search_destinations">Search Destinations</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\strings.xml:14: Warning: The resource R.string.search_hint appears to be unused [UnusedResources]
+    <string name="search_hint">Where do you want to go?</string>
+            ~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\strings.xml:17: Warning: The resource R.string.my_trips appears to be unused [UnusedResources]
+    <string name="my_trips">My Trips</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\strings.xml:18: Warning: The resource R.string.no_trips appears to be unused [UnusedResources]
+    <string name="no_trips">No trips planned yet</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\values\strings.xml:21: Warning: The resource R.string.profile appears to be unused [UnusedResources]
+    <string name="profile">Profile</string>
+            ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\java\com\tripease\app\ui\profile\ProfileFragment.kt:42: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.textProfile.text = "Welcome, ${currentUser.displayName ?: currentUser.email}!"
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\java\com\tripease\app\ui\profile\ProfileFragment.kt:42: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.textProfile.text = "Welcome, ${currentUser.displayName ?: currentUser.email}!"
+                                        ~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_login.xml:75: Warning: Hardcoded string "Don't have an account?", should use @string resource [HardcodedText]
+        android:text="Don't have an account?"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_login.xml:86: Warning: Hardcoded string "Sign Up", should use @string resource [HardcodedText]
+        android:text="Sign Up"
+        ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_profile.xml:43: Warning: Hardcoded string "Profile Details", should use @string resource [HardcodedText]
+                android:text="Profile Details"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_profile.xml:59: Warning: Hardcoded string "Email:", should use @string resource [HardcodedText]
+                    android:text="Email:"
+                    ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_profile.xml:69: Warning: Hardcoded string "email@example.com", should use @string resource [HardcodedText]
+                    android:text="email@example.com"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_signup.xml:15: Warning: Hardcoded string "Sign Up", should use @string resource [HardcodedText]
+        android:text="Sign Up"
+        ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_signup.xml:36: Warning: Hardcoded string "Full Name", should use @string resource [HardcodedText]
+            android:hint="Full Name"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_signup.xml:89: Warning: Hardcoded string "Confirm Password", should use @string resource [HardcodedText]
+            android:hint="Confirm Password"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_signup.xml:98: Warning: Hardcoded string "Sign Up", should use @string resource [HardcodedText]
+        android:text="Sign Up"
+        ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\thenn\OneDrive\Desktop\SLIIT\4Y1S\MADD\Assignment 01\TripEase\app\src\main\res\layout\fragment_signup.xml:110: Warning: Hardcoded string "Already have an account?", should use @string resource [HardcodedText]
+        android:text="Already have an account?"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 42 warnings

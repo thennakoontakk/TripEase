@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576432454742",
+    "project_id": "tripease-6e6e4",
+    "storage_bucket": "tripease-6e6e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576432454742:android:c63faa1920e837d14ccff7",
+        "android_client_info": {
+          "package_name": "com.tripease.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjYy8S5aZ3A7PgN0vX-VXkfo5SlqFYvIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

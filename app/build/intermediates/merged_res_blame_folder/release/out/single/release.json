@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\drawable_ic_search_24.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\drawable\\ic_search_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\drawable_ic_profile_24.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\drawable\\ic_profile_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\drawable_ic_trips_24.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\drawable\\ic_trips_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\layout_fragment_trips.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\layout\\fragment_trips.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\layout_fragment_signup.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\layout\\fragment_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.tripease.app-merged_res-56:/navigation_mobile_navigation.xml.flat",
+        "source": "com.tripease.app-main-57:/navigation/mobile_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\drawable_ic_home_24.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\drawable\\ic_home_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\layout_fragment_search.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\layout\\fragment_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\navigation_mobile_navigation.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\navigation\\mobile_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-merged_res-56:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\thenn\\.gradle\\daemon\\8.0\\com.tripease.app-main-57:\\xml\\backup_rules.xml"
+    }
+]
