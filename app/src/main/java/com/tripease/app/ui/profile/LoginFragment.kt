@@ -10,7 +10,6 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
 import com.google.firebase.auth.FirebaseAuth
 import com.tripease.app.R
-import com.tripease.app.MainActivity
 import com.tripease.app.databinding.FragmentLoginBinding
 
 class LoginFragment : Fragment() {
@@ -59,8 +58,6 @@ class LoginFragment : Fragment() {
                     // Sign in success
                     val user = auth.currentUser
                     Toast.makeText(context, "Authentication successful.", Toast.LENGTH_SHORT).show()
-                    // Show bottom navigation bar
-                    (activity as? MainActivity)?.binding?.navView?.visibility = View.VISIBLE
                     // Navigate to home page
                     findNavController().navigate(R.id.action_navigation_login_to_navigation_home)
                 } else {

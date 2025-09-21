@@ -10,7 +10,6 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
 import com.google.firebase.auth.FirebaseAuth
 import com.tripease.app.R
-import com.tripease.app.MainActivity
 import com.tripease.app.databinding.FragmentProfileBinding
 
 class ProfileFragment : Fragment() {
@@ -48,8 +47,6 @@ class ProfileFragment : Fragment() {
             binding.buttonLogout.setOnClickListener {
                 auth.signOut()
                 Toast.makeText(context, "Logged out successfully", Toast.LENGTH_SHORT).show()
-                // Hide bottom navigation bar
-                (activity as? MainActivity)?.binding?.navView?.visibility = View.GONE
                 // Redirect to login after logout
                 findNavController().navigate(R.id.action_navigation_profile_to_navigation_login)
             }
